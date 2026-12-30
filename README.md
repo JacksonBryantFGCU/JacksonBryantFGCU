@@ -25,21 +25,21 @@ As an undergraduate research assistant, I connected our autonomous driving lab's
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JacksonBryantFGCU/DeskOS"><img src="./assets/deskos.svg" width="100%" alt="DeskOS"></a>
-      <h3><a href="https://github.com/JacksonBryantFGCU/DeskOS">DeskOS</a></h3>
-      My version of <a href="https://github.com/Tianyu199509/DeskBox">DeskBox</a> restores a project's windows, dev servers, and widgets on Windows 11 with one command.
+      <a href="https://www.jacksonbryant.com/#projects"><img src="./assets/ace-ai.svg" width="100%" alt="ACE.AI"></a>
+      <h3><a href="https://www.jacksonbryant.com/#projects">ACE.AI</a></h3>
+      I led backend development and added voice interviews to our team's mock interview app during a 36-hour hackathon.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JacksonBryantFGCU/Purgatory"><img src="./assets/purgatory.svg" width="100%" alt="Purgatory"></a>
-      <h3><a href="https://github.com/JacksonBryantFGCU/Purgatory">Purgatory</a></h3>
-      Diagnose a slow checkout, then simulate how a cache or a read replica affects latency under load.
+      <a href="https://www.zontaclubofnaples.org/"><img src="./assets/zonta-club.svg" width="100%" alt="Zonta Club of Naples"></a>
+      <h3><a href="https://www.zontaclubofnaples.org/">Zonta Club of Naples</a></h3>
+      I built the club's membership and payment system. Officers can publish events and scholarship updates through Sanity. <a href="https://github.com/JacksonBryantFGCU/zonta-club">Source</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JacksonBryantFGCU/forge-cli"><img src="./assets/forge.svg" width="100%" alt="Forge CLI"></a>
-      <h3><a href="https://github.com/JacksonBryantFGCU/forge-cli">Forge CLI</a></h3>
-      My TypeScript CLI scaffolds React and Express projects and runs pre-deployment checks.
+      <a href="https://github.com/JacksonBryantFGCU/DeskOS"><img src="./assets/deskos.svg" width="100%" alt="DeskOS"></a>
+      <h3><a href="https://github.com/JacksonBryantFGCU/DeskOS">DeskOS</a></h3>
+      My version of <a href="https://github.com/Tianyu199509/DeskBox">DeskBox</a> restores a project's windows, dev servers, and widgets on Windows 11 with one command.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SeanPeppers/turtle-light-check"><img src="./assets/turtle-light-check.svg" width="100%" alt="Turtle Light Check"></a>
@@ -49,19 +49,13 @@ As an undergraduate research assistant, I connected our autonomous driving lab's
   </tr>
 </table>
 
-## Web apps &amp; client work
-
-**[Zonta Club of Naples](https://www.zontaclubofnaples.org/)** · [Source](https://github.com/JacksonBryantFGCU/zonta-club)<br>
-I built the membership and payment system with React, Express, and Stripe. Club officers can publish events and update scholarship information themselves through Sanity.
-
-**[ACE.AI](https://www.jacksonbryant.com/#projects)** · Company challenge winner at EagleHacks 2026<br>
-I led backend development and added voice interviews to our team's mock interview app in 36 hours. Candidates can practice behavioral questions aloud and solve technical problems in a browser editor.
-
 **More live sites** &nbsp; [Upgrades by Taylor](https://www.upgrades-by-taylor.com/) · [WellOn CPR](https://www.welloncpr.com/) · [AskLisa](https://asksunstonelisa.com/)
 
 ## Hackathons in 2026
 
-**1st place** at FGCU AI Day · **3rd place** at EagleHacks and the FGCU Qiskit Quantum Hackathon
+- **1st place** · FGCU AI Day
+- **3rd place and a company challenge award** · EagleHacks with ACE.AI
+- **3rd place** · FGCU Qiskit Quantum Hackathon
 
 ## Tools I use
 
