@@ -1,91 +1,80 @@
-<h1 align="center">Hi, I'm Jackson Bryant</h1>
-
 <p align="center">
-  <b>Software Engineering Student @ Florida Gulf Coast University · Freelance Web Developer</b>
+  <a href="https://www.jacksonbryant.com">
+    <picture>
+      <source media="(max-width: 560px)" srcset="./assets/jackson-mobile.svg">
+      <img src="./assets/jackson-bryant.svg" width="100%" alt="Jackson Bryant — Software engineer working on full-stack development and autonomous driving">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.jacksonbryant.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/jacksonbryant-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:jackbryant5589@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=JacksonBryantFGCU&style=for-the-badge&color=0A66C2" alt="Profile views"/>
+  <a href="https://www.jacksonbryant.com"><strong>Portfolio</strong></a> ·
+  <a href="https://www.jacksonbryant.com/jackson-bryant-resume-spring-2027.pdf"><strong>Résumé</strong></a> ·
+  <a href="https://www.linkedin.com/in/jacksonbryant-dev"><strong>LinkedIn</strong></a> ·
+  <a href="mailto:jackbryant5589@gmail.com"><strong>Email</strong></a>
 </p>
 
----
+I'm Jackson, a software engineering senior at **Florida Gulf Coast University** graduating in **May 2027**. I build web apps for Southwest Florida nonprofits and small businesses. I'm also president of FGCU's [Computer Science & Software Engineering Club](https://github.com/JacksonBryantFGCU/cssec-website).
 
-## About Me
+As an undergraduate research assistant, I connected our autonomous driving lab's Livox MID-360 LiDAR to Autoware using ROS 2. That work inspired the [Three.js point cloud](https://github.com/JacksonBryantFGCU/jacksonbryantportfolio-v2/blob/main/src/three/pointCloud.ts) on my portfolio.
 
-I'm a Junior studying **Software Engineering** at Florida Gulf Coast University and a **freelance web developer** building sites and web apps for local clients and small businesses. I focus on clean, responsive front-ends and I'm deepening my expertise in **React.js** and **Next.js**.
+**I'm open to software engineering internships and freelance web projects.** [Get in touch](mailto:jackbryant5589@gmail.com).
 
-- Pursuing a B.S. in Software Engineering at FGCU
-- ~2 years building real projects for clients in my community
-- Currently leveling up with **React.js**, **Next.js**, and full-stack development
-- Most comfortable working in **TypeScript**
-- Reach me at **jackbryant5589@gmail.com**
+## Selected projects
 
-> **Open to freelance web development work** — websites and web apps for small businesses and individuals.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JacksonBryantFGCU/DeskOS"><img src="./assets/deskos.svg" width="100%" alt="DeskOS"></a>
+      <h3><a href="https://github.com/JacksonBryantFGCU/DeskOS">DeskOS</a></h3>
+      My version of <a href="https://github.com/Tianyu199509/DeskBox">DeskBox</a> restores a project's windows, dev servers, and widgets on Windows 11 with one command.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JacksonBryantFGCU/Purgatory"><img src="./assets/purgatory.svg" width="100%" alt="Purgatory"></a>
+      <h3><a href="https://github.com/JacksonBryantFGCU/Purgatory">Purgatory</a></h3>
+      Diagnose a slow checkout, then simulate how a cache or a read replica affects latency under load.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JacksonBryantFGCU/forge-cli"><img src="./assets/forge.svg" width="100%" alt="Forge CLI"></a>
+      <h3><a href="https://github.com/JacksonBryantFGCU/forge-cli">Forge CLI</a></h3>
+      My TypeScript CLI scaffolds React and Express projects and runs pre-deployment checks.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SeanPeppers/turtle-light-check"><img src="./assets/turtle-light-check.svg" width="100%" alt="Turtle Light Check"></a>
+      <h3><a href="https://github.com/SeanPeppers/turtle-light-check">Turtle Light Check</a></h3>
+      I built our team's interactive demo showing how beach lights draw hatchlings away from the sea.
+    </td>
+  </tr>
+</table>
 
----
+## Web apps &amp; client work
 
-## Featured Projects
+**[Zonta Club of Naples](https://www.zontaclubofnaples.org/)** · [Source](https://github.com/JacksonBryantFGCU/zonta-club)<br>
+I built the membership and payment system with React, Express, and Stripe. Club officers can publish events and update scholarship information themselves through Sanity.
 
-| Project | Description | Tech |
-| ------- | ----------- | ---- |
-| **ACE.AI** | Mock interview platform for software engineers with behavioral and technical questions and voice interaction. | React · TypeScript · Node · Supabase · Tailwind |
-| **Portfolio Website** | My personal portfolio showcasing projects, skills, and contact info. | React · TailwindCSS · Vercel |
-| **Zonta Club Website** | A website built for the Zonta Club to support their community work. | React · TypeScript · Node · Sanity CMS |
+**[ACE.AI](https://www.jacksonbryant.com/#projects)** · Company challenge winner at EagleHacks 2026<br>
+I led backend development and added voice interviews to our team's mock interview app in 36 hours. Candidates can practice behavioral questions aloud and solve technical problems in a browser editor.
 
-<!-- Swap in real repo links above, e.g. [**ACE.AI**](https://github.com/JacksonBryantFGCU/ace-ai) -->
----
+**More live sites** &nbsp; [Upgrades by Taylor](https://www.upgrades-by-taylor.com/) · [WellOn CPR](https://www.welloncpr.com/) · [AskLisa](https://asksunstonelisa.com/)
 
-## Tech Stack
+## Hackathons in 2026
 
-**Languages**
+**1st place** at FGCU AI Day · **3rd place** at EagleHacks and the FGCU Qiskit Quantum Hackathon
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Tools I use
 
-**Frontend**
+- **Languages** &nbsp; TypeScript, JavaScript, Python, SQL
+- **Web** &nbsp; React, Next.js, Tailwind CSS, Three.js
+- **Backend & data** &nbsp; Node.js, Express, PostgreSQL, Supabase, Sanity
+- **Testing** &nbsp; Vitest, Playwright
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-2C2E3B?style=for-the-badge&logo=electron&logoColor=9FEAF9)
+<details>
+<summary><strong>Certifications</strong></summary>
 
-**Backend & Database**
+- [Relational Database](https://www.freecodecamp.org/certification/fcc9736ba88-0cad-4eb6-b72b-271aa251ff30/relational-databases-v9) · freeCodeCamp
+- [Scientific Computing with Python](https://www.freecodecamp.org/certification/JacksonBryantFGCU/scientific-computing-with-python-v7) · freeCodeCamp
+- [Securing Projects with OpenSSF](https://github.com/JacksonBryantFGCU/certifications) · The Linux Foundation
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## Certifications
-
-- **Scientific Computing with Python** — freeCodeCamp
-- **OpenSSF Scorecard Certification** — The Linux Foundation
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JacksonBryantFGCU&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Jackson's GitHub stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JacksonBryantFGCU&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook&exclude_repo=Machine-Learning-Project" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JacksonBryantFGCU&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
----
-
-<p align="center"><i>Thanks for stopping by.</i></p>
+</details>
